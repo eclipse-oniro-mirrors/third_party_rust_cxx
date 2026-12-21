@@ -40,6 +40,7 @@ config("cxx_cppdeps_header_config") {
 }
 
 ohos_static_library("cxx_cppdeps") {
+  branch_protector_frt = "bti"
   part_name = "build_framework"
   subsystem_name = "build"
   defines = [ "RUST_CXX_NO_EXCEPTIONS" ]
